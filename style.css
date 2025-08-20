@@ -1,0 +1,1238 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+  font-family: monospace;
+}
+
+main {
+  width: 100%;
+}
+
+html {
+  font-size: 1vw;
+}
+
+.view1 {
+  padding: 2rem 2rem;
+}
+.view1 .container {
+  display: flex;
+  justify-content: space-between;
+}
+.view1 .links {
+  display: flex;
+  font-size: 1.2rem;
+  gap: 1rem;
+}
+.view1 .logo {
+  font-size: 1.4rem;
+}
+.view1 .but {
+  background-color: black;
+  color: white;
+  width: 8rem;
+  border-radius: 25px;
+  padding: 0.5rem;
+}
+.view1 .img {
+  display: none;
+}
+
+.view2 {
+  padding: 0 1rem;
+}
+.view2 .h1tag {
+  font-size: 16rem;
+  font-weight: 100;
+}
+.view2 .links2 {
+  margin-top: -3rem;
+  padding: 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.view3 {
+  padding: 0 2rem;
+  margin-top: 5rem;
+}
+.view3 .im1 {
+  width: 50rem;
+  height: 43rem;
+}
+.view3 .cont2 {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 2rem;
+}
+.view3 .h3 {
+  font-size: 5rem;
+  font-size: 100;
+}
+.view3 .p1 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: grey;
+}
+.view3 .line1 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+.view3 .line2 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+.view3 .line3 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+.view3 .line4 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+.view3 .hr {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.view4 {
+  padding: 0 2rem;
+  margin-top: 5rem;
+}
+.view4 .cont4 {
+  display: flex;
+  gap: 2rem;
+}
+.view4 .im2 {
+  width: 40rem;
+  height: 40rem;
+}
+.view4 .h4 {
+  font-size: 5rem;
+  margin-top: 3rem;
+}
+.view4 .p2 {
+  font-size: 1.3rem;
+  margin-top: 1rem;
+  color: grey;
+}
+.view4 .what {
+  display: none;
+}
+
+.view5 {
+  padding: 0 2rem;
+  margin-top: 5rem;
+}
+.view5 .cont5 {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.view5 .im3 {
+  width: 50rem;
+  height: 50rem;
+}
+.view5 .h5 {
+  font-size: 7rem;
+  font-weight: lighter;
+}
+.view5 .inner {
+  margin-top: 5rem;
+  display: grid;
+  grid-template-areas: "a b";
+  gap: 2rem;
+}
+.view5 .hr1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+.view5 .p3 {
+  font-size: 2rem;
+}
+.view5 .p4 {
+  margin-top: 1rem;
+  color: grey;
+  font-size: 1.2rem;
+}
+.view5 .arrow {
+  display: flex;
+}
+.view5 .im4 {
+  margin-top: 1rem;
+  rotate: 130deg;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50px;
+}
+.view5 .p5 {
+  margin-top: 1.2rem;
+  margin-left: 0.5rem;
+}
+
+.hr2 {
+  margin-top: 8rem;
+  width: 100%;
+}
+
+.view6 {
+  padding: 0 2rem;
+}
+.view6 .p6 {
+  font-size: 12.5rem;
+}
+.view6 .cont6 {
+  margin-top: 2rem;
+  display: flex;
+  gap: 2rem;
+}
+.view6 .im5 {
+  width: 30rem;
+  height: 30rem;
+}
+.view6 .arr {
+  display: flex;
+  position: absolute;
+  margin-top: 25rem;
+  margin-left: 65rem;
+}
+.view6 .im6 {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50px;
+  rotate: 120deg;
+}
+.view6 .p7 {
+  font-size: 4.5rem;
+  font-weight: lighter;
+}
+.view6 .p8 {
+  font-size: 1.2rem;
+  color: grey;
+  margin-top: 1.5rem;
+}
+.view6 .p9 {
+  font-size: 1.2rem;
+  margin-left: 1rem;
+  margin-top: 0.3rem;
+}
+
+.view7 {
+  padding: 0 2rem;
+  margin-top: 5rem;
+}
+.view7 .cont7 {
+  display: flex;
+  gap: 2rem;
+  flex-direction: row-reverse;
+}
+.view7 .im7 {
+  width: 30rem;
+  height: 30rem;
+}
+.view7 .arr1 {
+  display: flex;
+}
+.view7 .im9 {
+  position: absolute;
+  margin-top: 25rem;
+  width: 2rem;
+  height: 2rem;
+  margin-left: 2rem;
+  border-radius: 50px;
+  rotate: 120deg;
+}
+.view7 .p10 {
+  font-size: 5.2rem;
+}
+.view7 .pt {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: grey;
+}
+.view7 .pt1 {
+  position: absolute;
+  margin-top: 25.2rem;
+  margin-left: 4.5rem;
+}
+
+.hr3 {
+  width: 100%;
+  margin-top: 8rem;
+}
+
+.view8 {
+  padding: 0 2rem;
+}
+.view8 .head1 {
+  display: flex;
+  justify-content: end;
+}
+.view8 .cont8 {
+  margin-top: 2rem;
+  width: 65%;
+  margin-left: 33rem;
+}
+.view8 .pt2 {
+  font-size: 10.2rem;
+  font-weight: lighter;
+}
+.view8 .hr4 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.view8 .tags {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.7rem;
+}
+
+.hr5 {
+  width: 100%;
+  margin-top: 6rem;
+}
+
+.view9 {
+  margin-top: 5rem;
+  padding: 0 2rem;
+}
+.view9 .cont9 {
+  display: flex;
+  justify-content: space-between;
+}
+.view9 .pt10 {
+  font-size: 10.5rem;
+  font-weight: lighter;
+  margin-left: 2rem;
+}
+.view9 .pt11 {
+  margin-top: 3.5rem;
+  margin-left: 20rem;
+  font-size: 1.5rem;
+  color: grey;
+  margin-right: 2rem;
+}
+
+.view10 {
+  margin-top: 5rem;
+  padding: 0 2rem;
+}
+.view10 .img1 {
+  width: 86%;
+  height: 65%;
+}
+.view10 .img11 {
+  width: 86%;
+  height: 65.4%;
+}
+.view10 .img12 {
+  width: 78%;
+  height: 66%;
+}
+.view10 .img13 {
+  width: 86%;
+  height: 66%;
+}
+.view10 .p11 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.view10 .img2 {
+  width: 10%;
+  margin-left: 7.5rem;
+}
+.view10 .img5 {
+  width: 9%;
+}
+.view10 .img6 {
+  width: 10%;
+}
+.view10 .line5 {
+  display: flex;
+  justify-content: space-between;
+}
+.view10 .container1 {
+  display: flex;
+}
+.view10 .p12 {
+  margin-right: 5rem;
+  margin-top: 2rem;
+  color: grey;
+  font-size: 1.2rem;
+}
+
+.view11 {
+  padding: 0 2rem;
+}
+.view11 .hr6 {
+  width: 45%;
+  margin-top: 6rem;
+  margin-left: 50rem;
+  margin-right: 5rem;
+}
+.view11 .pt12 {
+  margin-top: 2rem;
+  margin-left: 50rem;
+}
+.view11 .pt13 {
+  margin-top: 1rem;
+  font-size: 4.5rem;
+  margin-left: 50rem;
+}
+.view11 .arr2 {
+  display: flex;
+}
+.view11 .img7 {
+  width: 2.5%;
+  height: 3%;
+  border-radius: 50px;
+  rotate: 120deg;
+  margin-left: 50rem;
+  margin-top: 5rem;
+}
+.view11 .pt14 {
+  margin-top: 5.5rem;
+  margin-left: 1rem;
+}
+
+.view12 {
+  padding: 3rem 2rem;
+  background-color: black;
+  margin-top: 7rem;
+}
+.view12 .p15 {
+  color: white;
+  font-size: 14rem;
+  font-weight: 100;
+  margin-top: 5rem;
+}
+.view12 .p16 {
+  color: white;
+  text-align: center;
+  margin-left: 15rem;
+  margin-right: 13rem;
+  font-size: 5rem;
+}
+.view12 .but1 {
+  margin-top: 1rem;
+  text-align: center;
+}
+.view12 .p17 {
+  width: 12%;
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  border-radius: 25px;
+}
+.view12 .hr7 {
+  margin-top: 7rem;
+  width: 100%;
+}
+.view12 .container3 {
+  display: flex;
+  gap: 3rem;
+}
+.view12 .logo2 {
+  margin-top: 4rem;
+  font-size: 1.5rem;
+  margin-left: 1.5rem;
+  color: white;
+}
+.view12 .insta {
+  margin-top: 9rem;
+  display: flex;
+}
+.view12 .insta1 {
+  width: 10%;
+  margin-left: 1rem;
+  color: white;
+}
+.view12 .ins {
+  margin-top: 0.6rem;
+  font-size: 1.2rem;
+  color: white;
+}
+.view12 .twitter {
+  display: flex;
+}
+.view12 .twitt {
+  width: 10%;
+  margin-left: 1rem;
+}
+.view12 .twit {
+  margin-top: 1.2rem;
+  color: white;
+  font-size: 1.2rem;
+}
+.view12 .be {
+  display: flex;
+}
+.view12 .behance {
+  width: 10%;
+  margin-left: 1rem;
+  border-radius: 50px;
+}
+.view12 .beh {
+  margin-top: 1.2rem;
+  color: white;
+  font-size: 1.2rem;
+}
+.view12 .pa {
+  color: white;
+  font-size: 1.5rem;
+  margin-top: 4rem;
+}
+.view12 .pa1 {
+  color: white;
+  margin-top: 2.5rem;
+  font-size: 1.2rem;
+}
+.view12 .pa2 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .pa3 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .pa4 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .pa5 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .pa6 {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 25px;
+  margin-top: 3rem;
+  margin-left: 1rem;
+  font-size: 1rem;
+}
+.view12 .cms {
+  margin-left: 11rem;
+}
+.view12 .cm {
+  color: white;
+  font-size: 1.5rem;
+  margin-top: 4rem;
+}
+.view12 .cm1 {
+  color: white;
+  margin-top: 2.5rem;
+  font-size: 1.2rem;
+}
+.view12 .cm2 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .cm3 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .cm4 {
+  color: white;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+.view12 .cm5 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .cm6 {
+  color: white;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .utility {
+  margin-left: 12rem;
+}
+.view12 .ut {
+  margin-top: 4rem;
+  color: white;
+  font-size: 1.2rem;
+}
+.view12 .ut1 {
+  color: white;
+  margin-top: 2.5rem;
+  font-size: 1.2rem;
+}
+.view12 .ut2 {
+  color: white;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+.view12 .ut3 {
+  color: white;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+.view12 .ut4 {
+  color: white;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+.view12 .ut5 {
+  color: white;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+.view12 .pages {
+  margin-left: -12rem;
+}
+.view12 .footer {
+  display: flex;
+  justify-content: space-between;
+}
+.view12 .lakhan {
+  margin-top: 5rem;
+  color: grey;
+  font-size: 1.2rem;
+}
+.view12 .footer1 {
+  display: flex;
+}
+.view12 .top {
+  color: white;
+  margin-top: 5.3rem;
+  margin-right: 1rem;
+  font-size: 1.2rem;
+}
+.view12 .arr3 {
+  width: 3rem;
+  height: 3rem;
+  margin-top: 4.5rem;
+  border-radius: 50px;
+  rotate: -90deg;
+}
+
+.hr9 {
+  margin-top: 6rem;
+  display: none;
+}
+
+@media (max-width: 900px) {
+  html {
+    font-size: 1vw;
+  }
+  .view1 {
+    padding: 2rem 5rem;
+    width: 100%;
+  }
+  .view1 .logo {
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view1 .links {
+    display: none;
+  }
+  .view1 .img {
+    display: block;
+    width: 18rem;
+  }
+  .view2 {
+    padding: 0 2rem;
+    width: 100%;
+  }
+  .view2 .h1tag {
+    font-size: 14.5rem;
+  }
+  .view2 .links2 {
+    font-size: 4rem;
+    display: flex;
+    justify-content: space-between;
+  }
+  .view3 {
+    padding: 0 5rem;
+    margin-top: 10rem;
+    width: 100%;
+  }
+  .view3 .im1 {
+    width: 100%;
+    height: 50vh;
+  }
+  .view3 .cont2 {
+    display: block;
+    flex-direction: row-reverse;
+    gap: 2rem;
+  }
+  .view3 .h3 {
+    margin-top: 10rem;
+    font-size: 10rem;
+    font-size: 100;
+  }
+  .view3 .p1 {
+    margin-top: 1rem;
+    font-size: 5.5rem;
+    color: grey;
+  }
+  .view3 .line1 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 6.5rem;
+    font-weight: 100;
+  }
+  .view3 .line2 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 6.5rem;
+    font-weight: 100;
+  }
+  .view3 .line3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 6.5rem;
+    font-weight: 100;
+  }
+  .view3 .line4 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 6.5rem;
+    font-weight: 100;
+  }
+  .view3 .hr {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+  .view4 {
+    padding: 0 5rem;
+    margin-top: 15rem;
+    width: 100%;
+  }
+  .view4 .cont4 {
+    display: block;
+  }
+  .view4 .im2 {
+    width: 100%;
+    height: 50vh;
+  }
+  .view4 .h4 {
+    font-size: 12rem;
+    margin-top: 3rem;
+  }
+  .view4 .p2 {
+    font-size: 5.5rem;
+    margin-top: 1.5rem;
+    color: grey;
+  }
+  .view5 {
+    padding: 0 5rem;
+    margin-top: 15rem;
+    width: 100%;
+  }
+  .view5 .cont5 {
+    display: block;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+  .view5 .h5 {
+    font-size: 13rem;
+    font-weight: lighter;
+  }
+  .view5 .inner {
+    display: block;
+  }
+  .view5 .p3 {
+    font-size: 8rem;
+  }
+  .view5 .p4 {
+    margin-top: 3rem;
+    color: grey;
+    font-size: 6.2rem;
+  }
+  .view5 .im4 {
+    margin-top: 3rem;
+    rotate: 130deg;
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50px;
+  }
+  .view5 .p5 {
+    margin-top: 5rem;
+    margin-left: 1.5rem;
+    font-size: 5rem;
+  }
+  .view5 .hr1 {
+    margin-top: 5rem;
+    margin-bottom: 6rem;
+  }
+  .view5 .im3 {
+    margin-top: 8rem;
+    width: 100%;
+    height: 80%;
+  }
+  .hr2 {
+    margin-top: 15rem;
+    width: 100%;
+  }
+  .view6 {
+    padding: 0 5rem;
+    margin-top: 5rem;
+    width: 100%;
+  }
+  .view6 .p6 {
+    font-size: 12.5rem;
+    font-weight: medium;
+  }
+  .view6 .cont6 {
+    margin-top: 2rem;
+    display: block;
+  }
+  .view6 .im5 {
+    margin-top: 7rem;
+    width: 100%;
+    height: 80%;
+  }
+  .view6 .p7 {
+    font-size: 12.5rem;
+    margin-top: 5rem;
+    font-weight: none;
+  }
+  .view6 .p8 {
+    font-size: 5.2rem;
+    color: grey;
+    margin-top: 1.5rem;
+  }
+  .view6 .p9 {
+    font-size: 5.2rem;
+    margin-left: 2rem;
+    margin-top: 1.2rem;
+  }
+  .view6 .arr {
+    display: flex;
+    position: absolute;
+    margin-top: 5rem;
+    margin-left: 0rem;
+  }
+  .view6 .im6 {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50px;
+    rotate: 120deg;
+  }
+  .view7 {
+    padding: 0 5rem;
+    margin-top: 25rem;
+    width: 100%;
+  }
+  .view7 .cont7 {
+    display: block;
+  }
+  .view7 .im7 {
+    width: 100%;
+    height: 80%;
+    margin-top: 5rem;
+  }
+  .view7 .p10 {
+    font-size: 15.5rem;
+    margin-top: 2rem;
+  }
+  .view7 .pt {
+    font-size: 5.2rem;
+    margin-top: 2rem;
+  }
+  .view7 .im9 {
+    position: absolute;
+    margin-top: 5rem;
+    width: 10rem;
+    height: 10rem;
+    margin-left: 0rem;
+    border-radius: 50px;
+    rotate: 120deg;
+  }
+  .view7 .pt1 {
+    position: absolute;
+    margin-top: 5.8rem;
+    font-size: 5.2rem;
+    margin-left: 12rem;
+  }
+  .hr3 {
+    margin-top: 30rem;
+    width: 100%;
+  }
+  .view8 {
+    padding: 0 5rem;
+    width: 100%;
+  }
+  .view8 .head1 {
+    display: flex;
+    justify-content: start;
+  }
+  .view8 .pt2 {
+    font-size: 18rem;
+  }
+  .view8 .cont8 {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 5rem;
+  }
+  .view8 .hr4 {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+  }
+  .view8 .tags {
+    display: flex;
+    justify-content: space-between;
+    font-size: 6rem;
+  }
+  .hr5 {
+    margin-top: 10rem;
+  }
+  .view9 {
+    margin-top: 5rem;
+    padding: 0 5rem;
+    width: 100%;
+  }
+  .view9 .cont9 {
+    display: block;
+    justify-content: space-between;
+  }
+  .view9 .pt10 {
+    font-size: 26rem;
+    font-weight: lighter;
+    margin-left: 0rem;
+  }
+  .view9 .pt11 {
+    margin-top: 3.5rem;
+    margin-left: 0rem;
+    font-size: 6rem;
+    color: grey;
+    margin-right: 0rem;
+  }
+  .view10 {
+    margin-top: 10rem;
+    padding: 0 5rem;
+    width: 100%;
+  }
+  .view10 .container1 {
+    display: block;
+  }
+  .view10 .img1 {
+    width: 100%;
+    height: 65%;
+  }
+  .view10 .img11 {
+    width: 100%;
+    height: 65%;
+  }
+  .view10 .img12 {
+    width: 100%;
+    height: 65%;
+  }
+  .view10 .img13 {
+    width: 100%;
+    height: 65%;
+  }
+  .view10 .p11 {
+    font-size: 10rem;
+    margin-bottom: 1rem;
+  }
+  .view10 .img2 {
+    width: 10%;
+    margin-left: 45.5rem;
+  }
+  .view10 .pt6 {
+    font-size: 5rem;
+  }
+  .view10 .p11 {
+    margin-top: 10rem;
+    margin-bottom: 4rem;
+  }
+  .view10 .p12 {
+    font-size: 7rem;
+    margin-top: 5rem;
+  }
+  .view11 {
+    margin-top: 15rem;
+    padding: 0 5rem;
+    width: 100%;
+  }
+  .view11 .hr6 {
+    width: 100%;
+    margin-top: 6rem;
+    margin-left: 0rem;
+    margin-right: 5rem;
+  }
+  .view11 .pt12 {
+    margin-top: 5rem;
+    margin-left: 0rem;
+    font-size: 12rem;
+  }
+  .view11 .pt13 {
+    margin-top: 5rem;
+    font-size: 7.5rem;
+    margin-left: 0rem;
+    margin-right: 12rem;
+  }
+  .view11 .arr2 {
+    display: flex;
+  }
+  .view11 .img7 {
+    width: 10%;
+    height: 10%;
+    border-radius: 50px;
+    rotate: 120deg;
+    margin-left: 0rem;
+    margin-top: 5rem;
+  }
+  .view11 .pt14 {
+    margin-top: 6rem;
+    margin-left: 3rem;
+    font-size: 5rem;
+  }
+  .view12 {
+    padding: 2rem 5rem;
+    background-color: black;
+    margin-top: 20rem;
+    width: 100%;
+  }
+  .view12 .p15 {
+    color: white;
+    font-size: 12rem;
+    font-weight: 100;
+    margin-top: 10rem;
+  }
+  .view12 .p16 {
+    color: white;
+    margin-top: 5rem;
+    text-align: center;
+    margin-left: 15rem;
+    margin-right: 13rem;
+    font-size: 6rem;
+  }
+  .view12 .but1 {
+    margin-top: 1rem;
+    text-align: center;
+  }
+  .view12 .p17 {
+    width: 50%;
+    padding: 0.5rem;
+    font-size: 5rem;
+    margin-top: 3rem;
+    border-radius: 25px;
+  }
+  .view12 .hr7 {
+    margin-top: 12rem;
+    width: 100%;
+  }
+  .view12 .container3 {
+    display: block;
+    gap: 3rem;
+  }
+  .view12 .logo2 {
+    margin-top: 8rem;
+    font-size: 6rem;
+    margin-left: 1.5rem;
+    color: white;
+  }
+  .view12 .insta {
+    margin-top: 9rem;
+    display: flex;
+  }
+  .view12 .insta1 {
+    width: 15%;
+    margin-left: 1rem;
+    color: white;
+  }
+  .view12 .ins {
+    margin-top: 1rem;
+    font-size: 5rem;
+    color: white;
+  }
+  .view12 .twitter {
+    display: flex;
+  }
+  .view12 .twitt {
+    width: 15%;
+    margin-left: 1rem;
+  }
+  .view12 .twit {
+    margin-top: 2.5rem;
+    color: white;
+    font-size: 5rem;
+  }
+  .view12 .be {
+    display: flex;
+  }
+  .view12 .behance {
+    width: 15%;
+    margin-left: 1rem;
+    border-radius: 50px;
+  }
+  .view12 .beh {
+    margin-top: 1.2rem;
+    color: white;
+    font-size: 5rem;
+  }
+  .view12 .pages {
+    margin-left: 0rem;
+    margin-top: 5rem;
+  }
+  .view12 .pa {
+    color: white;
+    font-size: 9rem;
+    margin-top: 10rem;
+  }
+  .view12 .pa1 {
+    color: white;
+    margin-top: 8rem;
+    font-size: 6rem;
+  }
+  .view12 .pa2 {
+    color: white;
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view12 .pa3 {
+    color: white;
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view12 .pa4 {
+    color: white;
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view12 .pa5 {
+    color: white;
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view12 .pa6 {
+    width: 60%;
+    padding: 0.5rem;
+    border-radius: 25px;
+    margin-top: 5rem;
+    margin-left: 1rem;
+    font-size: 5rem;
+  }
+  .view12 .cms {
+    margin-left: 0;
+    margin-top: 10rem;
+  }
+  .view12 .cm {
+    color: white;
+    font-size: 12rem;
+    margin-top: 4rem;
+  }
+  .view12 .cm1 {
+    color: white;
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view12 .cm2 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .cm3 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .cm4 {
+    color: white;
+    font-size: 6rem;
+    margin-top: 3rem;
+  }
+  .view12 .cm5 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .cm6 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .utility {
+    margin-left: 0;
+    margin-top: 10rem;
+  }
+  .view12 .ut {
+    margin-top: 4rem;
+    color: white;
+    font-size: 8rem;
+  }
+  .view12 .ut1 {
+    color: white;
+    margin-top: 5rem;
+    font-size: 6rem;
+  }
+  .view12 .ut2 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .ut3 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .ut4 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .ut5 {
+    color: white;
+    margin-top: 3rem;
+    font-size: 6rem;
+  }
+  .view12 .footer {
+    display: block;
+    margin-top: 15rem;
+    justify-content: space-between;
+  }
+  .view12 .lakhan {
+    margin-top: 5rem;
+    color: grey;
+    font-size: 6rem;
+    text-align: center;
+  }
+  .view12 .footer1 {
+    display: flex;
+  }
+  .view12 .top {
+    color: white;
+    margin-top: 5.3rem;
+    margin-right: 2rem;
+    font-size: 5rem;
+    margin-left: 30rem;
+  }
+  .view12 .arr3 {
+    width: 10rem;
+    height: 10rem;
+    margin-top: 5rem;
+    border-radius: 50px;
+    rotate: -90deg;
+  }
+  .hr9 {
+    margin-top: 15rem;
+    display: block;
+    color: black;
+  }
+}/*# sourceMappingURL=style.css.map */

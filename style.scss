@@ -1,0 +1,1299 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #fff;
+    font-family: monospace;
+
+}
+main{
+    width: 100%;
+}
+html{
+    font-size: 1vw;     
+}
+
+.view1{
+    padding:  2rem 2rem;
+
+    .container{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .links{
+        display: flex;
+        font-size: 1.2rem;
+        gap: 1rem;
+    }
+    .logo{
+        font-size: 1.4rem;
+    }
+    .but{
+        background-color: black;
+        color: white;
+        width: 8rem;
+        border-radius: 25px;
+        padding: 0.5rem;
+
+    }
+    .img{
+        display: none;
+    }
+
+}
+
+.view2{
+    padding:  0 1rem;
+    .h1tag{
+        font-size: 16rem;
+        font-weight: 100;
+    }
+    .links2{
+        margin-top: -3rem;
+        padding: 0 1.5rem;
+        display: flex;
+        justify-content:space-between;
+    }
+}
+
+.view3{
+        padding:  0 2rem;
+        margin-top: 5rem;
+
+        .im1{
+            width: 50rem;
+            height: 43rem;
+        }
+
+        .cont2{
+            display: flex;
+            flex-direction: row-reverse;
+            gap: 2rem;
+        }
+        .h3{
+            font-size: 5rem;
+            font-size: 100;
+        }
+        .p1{
+            margin-top: 1rem;
+            font-size: 1.5rem;
+            color: grey;
+        }
+
+        .line1{
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.5rem;
+            font-weight: 100;
+        }
+        .line2{
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.5rem;
+            font-weight: 100;
+        } 
+        .line3{
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.5rem;
+            font-weight: 100;
+        } 
+        .line4{
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.5rem;
+            font-weight: 100;
+        }
+        .hr{
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+    }
+
+.view4{
+    padding: 0 2rem;
+    margin-top: 5rem;
+    .cont4{
+        display: flex;
+        gap: 2rem;
+    }
+    .im2{
+        width: 40rem;
+        height: 40rem;
+    }
+    .h4{
+        font-size: 5rem;
+        margin-top: 3rem;
+    }
+    .p2{
+        font-size: 1.3rem;
+        margin-top: 1rem;
+        color: grey;
+    }
+    .what{
+        display:none;
+    }
+}
+
+.view5{
+    padding: 0 2rem;
+    margin-top: 5rem;
+    .cont5{
+        display: flex;
+        justify-content: space-between;
+        gap: 2rem;
+    }
+    .im3{
+        width: 50rem;
+        height: 50rem;
+    }
+    .h5{
+        font-size: 7rem;
+        font-weight: lighter;
+    }
+    .inner{
+        margin-top: 5rem;
+        display: grid;
+        grid-template-areas: "a b";
+        gap: 2rem;
+    }
+    .hr1{
+        margin-top: 0;
+        margin-bottom: 1rem;
+    }
+    .p3{
+        font-size: 2rem;
+    }
+    .p4{
+        margin-top: 1rem;
+        color: grey;
+        font-size: 1.2rem;
+    }
+    .arrow{
+        display: flex;
+    }
+    .im4{
+        margin-top: 1rem;
+        rotate: 130deg;
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50px;
+    }
+    .p5{
+        margin-top: 1.2rem;
+        margin-left: 0.5rem;
+    }
+    
+}
+.hr2{
+    margin-top: 8rem;
+    width: 100%;
+}
+.view6{
+    padding: 0 2rem;
+    .p6{
+        font-size: 12.5rem;
+    }
+    .cont6{
+        margin-top: 2rem;
+        display: flex;
+        gap: 2rem;
+    }
+    .im5{
+        width: 30rem;
+        height: 30rem;
+    }
+    .arr{
+        display: flex;
+        position: absolute;
+        margin-top:25rem;
+        margin-left: 65rem;
+    }
+    .im6{
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50px;
+        rotate: 120deg;
+    }
+    .p7{
+        font-size: 4.5rem;
+        font-weight: lighter;
+    }
+    .p8{
+        font-size: 1.2rem;
+        color: grey;
+        margin-top: 1.5rem;
+    }
+    .p9{
+        font-size: 1.2rem;
+        margin-left: 1rem;
+        margin-top: 0.3rem;
+    }
+}
+.view7{
+    padding: 0 2rem;
+    margin-top: 5rem;
+    .cont7{
+        display: flex;
+        gap: 2rem;
+        flex-direction: row-reverse;
+    }
+    .im7{
+        width: 30rem;
+        height: 30rem; 
+    }
+    .arr1{
+        display: flex;
+        
+
+    }
+    .im9{
+        position: absolute;
+        margin-top: 25rem;
+        width: 2rem;
+        height: 2rem;
+        margin-left: 2rem;
+        border-radius:50px ;
+        rotate: 120deg;
+    }
+    .p10{
+        font-size: 5.2rem;
+    }
+    .pt{
+         font-size: 1.2rem;
+         margin-top: 1rem;
+         color: grey;
+    }
+    .pt1{
+        position: absolute;
+        margin-top: 25.2rem;
+        margin-left: 4.5rem;
+    }
+}
+
+.hr3{
+    width: 100%;
+    margin-top: 8rem;
+}
+.view8{
+    padding: 0 2rem;
+    .head1{
+        display: flex;
+        justify-content:end ;
+    }
+    .cont8{
+        margin-top: 2rem;
+     width: 65%;
+     margin-left: 33rem;
+    }
+    .pt2{
+        font-size: 10.2rem;
+        font-weight: lighter;
+    }
+    .hr4{
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+    .tags{
+        display: flex;
+        justify-content: space-between;
+        font-size: 1.7rem;
+    }
+}
+.hr5{
+    width: 100%;
+    margin-top: 6rem;
+}
+.view9{
+    margin-top: 5rem;
+    padding: 0 2rem;
+    .cont9{
+        display: flex;
+        justify-content: space-between;
+    }
+    .pt10{
+        font-size: 10.5rem;
+        font-weight: lighter;
+        margin-left: 2rem;
+    }
+    .pt11{
+        margin-top: 3.5rem;
+        margin-left: 20rem;
+        font-size: 1.5rem;
+        color: grey;
+        margin-right: 2rem;
+    }
+}
+.view10{
+    margin-top: 5rem;
+    padding:0 2rem ;
+    .img1{
+        width: 86%;
+        height: 65%;
+    
+    }
+    .img11{
+        width: 86%;
+        height: 65.4%;
+    }
+    .img12{
+        width: 78%;
+        height: 66%;
+        
+    }
+    .img13{
+        width: 86%;
+        height: 66%;
+       
+    }
+    
+    .p11{
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    .img2{
+        width: 10%;
+        margin-left: 7.5rem;
+    }
+    .img5{
+        width: 9%;
+    }
+    .img6{
+        width: 10%;
+    }
+    .line5{
+      display: flex;
+      justify-content: space-between;
+       
+    }
+    .container1{
+        display: flex;
+        // gap: 0rem;
+    }
+    .p12{
+        margin-right: 5rem;
+        margin-top: 2rem;
+        color: grey;
+        font-size: 1.2rem;
+        
+    }
+   
+}
+.view11{
+    padding: 0 2rem;
+    .hr6{
+        width: 45%;
+        margin-top: 6rem;
+        margin-left: 50rem;
+        margin-right: 5rem;
+    }
+    .pt12{
+        margin-top: 2rem;
+        margin-left: 50rem;
+
+    }
+    .pt13{
+        margin-top: 1rem;
+        font-size: 4.5rem;
+        margin-left: 50rem;
+
+    }
+    .arr2{
+        display: flex;
+    }
+    .img7{
+        width: 2.5%;
+        height: 3%;
+        border-radius: 50px;
+        rotate: 120deg;
+        margin-left: 50rem;
+        margin-top: 5rem;
+    }
+    .pt14{
+        margin-top: 5.5rem;
+        margin-left: 1rem;
+    }
+}
+.view12{
+    padding: 3rem 2rem;
+    background-color: black;
+    margin-top: 7rem;
+    .p15{
+        color: white;
+        font-size: 14rem;
+        font-weight: 100;
+        margin-top: 5rem;
+    }
+    .p16{
+        color: white;
+        text-align: center;
+        margin-left: 15rem;
+        margin-right: 13rem;
+        font-size: 5rem;
+    }
+    .but1{
+        margin-top: 1rem;
+        text-align: center;
+    }
+    .p17{
+        width: 12%;
+        padding:0.5rem;
+        font-size: 1.2rem;
+        border-radius: 25px;
+    }
+    .hr7{
+        margin-top: 7rem;
+        width: 100%;
+    }
+    .container3{
+        display: flex;
+        gap: 3rem;
+    }
+    .logo2{
+        margin-top: 4rem;
+        font-size: 1.5rem;
+        margin-left: 1.5rem;
+        color: white;
+    }
+    .insta{
+        margin-top: 9rem;
+        display: flex;
+    }
+    .insta1{
+        width: 10%;
+        margin-left: 1rem;
+       
+        color: white;
+    }
+    .ins{
+        margin-top: .6rem;
+        font-size: 1.2rem;
+        color: white;
+    }
+    .twitter{
+       display: flex;
+
+    }
+    .twitt{
+        width: 10%;
+        margin-left: 1rem;
+    }
+    .twit{
+        margin-top: 1.2rem;
+        color: white;
+        font-size: 1.2rem;
+    }
+    .be{
+        display: flex;
+
+    }
+    .behance{
+        width: 10%;
+        margin-left: 1rem;
+        border-radius: 50px;
+    }
+    .beh{
+        margin-top: 1.2rem;
+        color: white;
+        font-size: 1.2rem;
+    }
+    .pa{
+        color: white;
+        font-size: 1.5rem;
+        margin-top: 4rem;
+    }
+    .pa1{
+        color: white;
+        margin-top: 2.5rem;
+        font-size: 1.2rem;
+    }
+    .pa2{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .pa3{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .pa4{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .pa5{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .pa6{
+        width: 100%;
+        padding: .5rem;
+        border-radius: 25px;
+        margin-top: 3rem;
+        margin-left: 1rem;
+        font-size: 1rem;
+        
+    }
+    .cms{
+        margin-left: 11rem;
+    }
+    .cm{
+        color: white;
+        font-size: 1.5rem;
+        margin-top: 4rem;
+    }
+    
+    .cm1{
+        color: white;
+        margin-top: 2.5rem;
+        font-size: 1.2rem;
+    }
+    .cm2{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .cm3{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .cm4{
+        color: white;
+        font-size: 1.2rem;
+        margin-top: 1rem;
+    }
+    .cm5{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .cm6{
+        color: white;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+    }
+    .utility{
+        margin-left: 12rem;
+    }
+
+    .ut{
+        margin-top: 4rem;
+        color: white;
+        font-size: 1.2rem;
+    }
+    .ut1{
+        color: white;
+        margin-top: 2.5rem;
+        font-size: 1.2rem;
+    }
+    .ut2{
+        color: white;
+        margin-top: 0.8rem;
+        font-size: 1.2rem;
+    }
+    .ut3{
+        color: white;
+        margin-top: 0.8rem;
+        font-size: 1.2rem;
+    }
+     .ut4{
+        color: white;
+        margin-top: 0.8rem;
+        font-size: 1.2rem;
+    } 
+    .ut5{
+        color: white;
+        margin-top: 0.8rem;
+        font-size: 1.2rem;
+    }
+
+
+  .pages{
+    margin-left: -12rem;
+  }
+    .footer{
+        display: flex;
+        justify-content: space-between;
+    }
+    .lakhan{
+        margin-top: 5rem;
+     color: grey;
+     font-size: 1.2rem;
+    }  
+
+    .footer1{
+        display: flex;
+    }
+
+    .top{
+        color: white;
+        margin-top: 5.3rem;
+        margin-right: 1rem;
+        font-size: 1.2rem;
+    }
+    .arr3{
+        width:3rem;
+        height: 3rem;
+        margin-top: 4.5rem;
+        border-radius: 50px;
+        rotate: -90deg;
+    }
+    
+}
+
+.hr9{
+    margin-top: 6rem;
+    display: none;
+}
+
+@media(max-width:900px){
+    html{
+        font-size: 1vw;
+    }
+    .view1{
+        padding:  2rem 5rem;
+        width: 100%;
+        .logo{
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .links{
+            display: none;
+        }
+        .img{
+            display: block;
+            width: 18rem;
+        }
+    }
+
+    .view2{
+        padding:  0 2rem;
+        width: 100%;
+
+        .h1tag{
+            font-size: 14.5rem;
+        }
+        .links2{
+            font-size: 4rem;
+            display: flex;
+            justify-content: space-between;
+        }
+    }
+
+    .view3{
+        padding:  0 5rem;
+        margin-top: 10rem;
+        width: 100%;
+        .im1{
+            width: 100%;
+            height: 50vh;
+
+        }
+        
+        .cont2{
+            display: block;
+            flex-direction: row-reverse;
+            gap: 2rem;
+        }
+
+        .h3{
+            margin-top: 10rem;
+            font-size: 10rem;
+            font-size: 100;
+        }
+        .p1{
+            margin-top: 1rem;
+            font-size: 5.5rem;
+            color: grey;
+        }
+        .line1{
+            display: flex;
+            justify-content: space-between;
+            font-size: 6.5rem;
+            font-weight: 100;
+        }
+        .line2{
+            display: flex;
+            justify-content: space-between;
+            font-size: 6.5rem;
+            font-weight: 100;
+        } 
+        .line3{
+            display: flex;
+            justify-content: space-between;
+            font-size: 6.5rem;
+            font-weight: 100;
+        } 
+        .line4{
+            display: flex;
+            justify-content: space-between;
+            font-size: 6.5rem;
+            font-weight: 100;
+        }
+        .hr{
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+    }
+    .view4{
+        padding: 0 5rem;
+        margin-top: 15rem;
+        width: 100%;
+        .cont4{
+            display: block;
+        }
+        .im2{
+            width: 100%;
+            height: 50vh;
+
+        }
+        .h4{
+            font-size: 12rem;
+            margin-top: 3rem;
+        }
+        .p2{
+            font-size: 5.5rem;
+            margin-top: 1.5rem;
+            color: grey;
+        }
+    }
+    .view5{
+        padding: 0 5rem;
+        margin-top: 15rem;
+        width: 100%;
+        .cont5{
+            display: block;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .h5{
+            font-size: 13rem;
+            font-weight: lighter;
+        }
+        .inner{
+            display: block;
+        }
+        .p3{
+            font-size: 8rem;
+        }
+        .p4{
+            margin-top: 3rem;
+            color: grey;
+            font-size: 6.2rem;
+        }
+        .im4{
+            margin-top: 3rem;
+            rotate: 130deg;
+            width: 10rem;
+            height: 10rem;
+            border-radius: 50px;
+        }
+        .p5{
+            margin-top: 5rem;
+            margin-left: 1.5rem;
+            font-size: 5rem;
+        }
+        .hr1{
+            margin-top: 5rem;
+            margin-bottom: 6rem;
+        }
+        .im3{
+            margin-top: 8rem;
+            width: 100%;
+            height: 80%;
+        }
+
+    }
+    .hr2{
+        margin-top: 15rem;
+        width: 100%;
+    }
+    .view6{
+        padding: 0 5rem;
+        margin-top: 5rem;
+        width: 100%;
+
+        .p6{
+            font-size: 12.5rem;
+            font-weight: medium;
+        }
+        .cont6{
+            margin-top: 2rem;
+            display: block;
+            
+        }
+        .im5{
+        margin-top: 7rem;
+            width: 100%;
+            height: 80%;
+        }
+        .p7{
+            font-size: 12.5rem;
+            margin-top: 5rem;
+            font-weight: none;
+        }
+        .p8{
+            font-size: 5.2rem;
+            color: grey;
+            margin-top: 1.5rem;
+        }
+        .p9{
+            font-size: 5.2rem;
+            margin-left: 2rem;
+            margin-top: 1.2rem;
+        }
+        .arr{
+            display: flex;
+            position: absolute;
+            margin-top:5rem;
+            margin-left: 0rem;
+        }
+        .im6{
+            width: 10rem;
+            height: 10rem;
+            border-radius: 50px;
+            rotate: 120deg;
+        }
+    }
+    .view7{
+        padding: 0 5rem;
+        margin-top: 25rem;
+        width: 100%;
+        .cont7{
+            display: block;
+
+        }
+        .im7{
+            width: 100%;
+            height: 80%;
+            margin-top: 5rem;
+        }
+        .p10{
+            font-size: 15.5rem;
+            margin-top: 2rem;
+        }
+        .pt{
+            font-size: 5.2rem;
+            margin-top: 2rem;
+        }
+        .im9{
+            position: absolute;
+            margin-top: 5rem;
+            width: 10rem;
+            height: 10rem;
+            margin-left: 0rem;
+            border-radius:50px ;
+            rotate: 120deg;
+        }
+        .pt1{
+            position: absolute;
+            margin-top: 5.8rem;
+            font-size: 5.2rem;
+            margin-left:12rem;
+        }
+    }
+    .hr3{
+        margin-top: 30rem;
+        width: 100%;
+
+    }
+
+    .view8{
+        padding: 0 5rem;
+        width: 100%;
+        .head1{
+            display: flex;
+            justify-content:start ;
+           
+        }
+        .pt2{
+            font-size: 18rem;
+        }
+
+        .cont8{
+            width: 100%;
+            margin-left: 0;
+            margin-top: 5rem;
+        }
+
+        .hr4{
+            margin-top: 5rem;
+            margin-bottom: 5rem;
+        }
+        .tags{
+            display: flex;
+            justify-content: space-between;
+            font-size: 6rem;
+
+        }
+    }
+    .hr5{
+        margin-top: 10rem;
+    }
+    .view9{
+        margin-top: 5rem;
+        padding: 0 5rem;
+        width: 100%;
+        .cont9{
+            display: block;
+            justify-content: space-between;
+        }
+        .pt10{
+            font-size: 26rem;
+            font-weight: lighter;
+            margin-left: 0rem;
+        }
+        .pt11{
+            margin-top: 3.5rem;
+            margin-left: 0rem;
+            font-size: 6rem;
+            color: grey;
+            margin-right: 0rem;
+        }
+    }
+    .view10{
+        margin-top: 10rem;
+        padding:0 5rem ;
+        width: 100%;
+        .container1{
+            display: block;
+            // gap: 0rem;
+        }
+        .img1{
+            width: 100%;
+            height: 65%;
+        
+        }
+        .img11{
+            width: 100%;
+            height: 65%;
+        }
+        .img12{
+            width: 100%;
+            height: 65%;
+            
+        }
+        .img13{
+            width: 100%;
+            height: 65%;
+           
+        }
+        .p11{
+            font-size: 10rem;
+            margin-bottom: 1rem;
+        }
+        .img2{
+            width: 10%;
+            margin-left: 45.5rem;
+        }
+        .pt6{
+            font-size: 5rem;
+        }
+        .p11{
+            margin-top: 10rem;
+            margin-bottom: 4rem;
+        }
+        .p12{
+            font-size: 7rem;
+            margin-top: 5rem;
+        }
+    }
+    .view11{
+        margin-top: 15rem;
+        padding: 0 5rem;
+        width: 100%;
+        .hr6{
+            width: 100%;
+            margin-top: 6rem;
+            margin-left: 0rem;
+            margin-right: 5rem;
+        }
+        .pt12{
+            margin-top: 5rem;
+            margin-left: 0rem;
+            font-size: 12rem;
+    
+        }
+        .pt13{
+            margin-top:5rem;
+            font-size: 7.5rem;
+            margin-left: 0rem;
+            margin-right: 12rem;
+    
+        }
+        .arr2{
+            display: flex;
+        }
+        .img7{
+            width: 10%;
+            height: 10%;
+            border-radius: 50px;
+            rotate: 120deg;
+            margin-left: 0rem;
+            margin-top: 5rem;
+        }
+        .pt14{
+            margin-top: 6rem;
+            margin-left: 3rem;
+            font-size: 5rem;
+        }
+    }
+    .view12{
+        padding: 2rem 5rem;
+        background-color: black;
+        margin-top: 20rem;
+        width: 100%;
+        .p15{
+            color: white;
+            font-size: 12rem;
+            font-weight: 100;
+            margin-top: 10rem;
+            
+        }
+        .p16{
+            color: white;
+            margin-top: 5rem;
+            text-align: center;
+            margin-left: 15rem;
+            margin-right: 13rem;
+            font-size: 6rem;
+        }
+        .but1{
+            margin-top: 1rem;
+           
+            text-align: center;
+        }
+        .p17{
+            width: 50%;
+            padding:0.5rem;
+            font-size: 5rem;
+            margin-top: 3rem;
+            border-radius: 25px;
+        }
+        .hr7{
+            margin-top: 12rem;
+            width: 100%;
+        }
+        .container3{
+            display: block;
+            gap: 3rem;
+        }
+        .logo2{
+            margin-top: 8rem;
+            font-size: 6rem;
+            margin-left: 1.5rem;
+            color: white;
+        }
+        .insta{
+            margin-top: 9rem;
+            display: flex;
+        }
+        .insta1{
+            width: 15%;
+            margin-left: 1rem;
+           
+            color: white;
+        }
+        .ins{
+            margin-top: 1rem;
+            font-size: 5rem;
+            color: white;
+        }
+        .twitter{
+           display: flex;
+    
+        }
+        .twitt{
+            width: 15%;
+            margin-left: 1rem;
+        }
+        .twit{
+            margin-top: 2.5rem;
+            color: white;
+            font-size: 5rem;
+        }
+        .be{
+            display: flex;
+    
+        }
+        .behance{
+            width: 15%;
+            margin-left: 1rem;
+            border-radius: 50px;
+        }
+        .beh{
+            margin-top: 1.2rem;
+            color: white;
+            font-size: 5rem;
+        }
+        
+      .pages{
+        margin-left: 0rem;
+        margin-top: 5rem;
+      }
+        .pa{
+            color: white;
+            font-size: 9rem;
+            margin-top: 10rem;
+        }
+        .pa1{
+            color: white;
+            margin-top: 8rem;
+            font-size: 6rem;
+        }
+        .pa2{
+            color: white;
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .pa3{
+            color: white;
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .pa4{
+            color: white;
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .pa5{
+            color: white;
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .pa6{
+            width: 60%;
+            padding: .5rem;
+            border-radius: 25px;
+            margin-top: 5rem;
+            margin-left: 1rem;
+            font-size: 5rem;
+            
+        }
+        .cms{
+            margin-left: 0;
+            margin-top: 10rem;
+        }
+        .cm{
+            color: white;
+            font-size: 12rem;
+            margin-top: 4rem;
+        }
+        
+        .cm1{
+            color: white;
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .cm2{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+        .cm3{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+        .cm4{
+            color: white;
+            font-size: 6rem;
+            margin-top: 3rem;
+        }
+        .cm5{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+        .cm6{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+        .utility{
+            margin-left:0;
+            margin-top: 10rem;
+        }
+    
+        .ut{
+            margin-top: 4rem;
+            color: white;
+            font-size:8rem;
+        }
+        .ut1{
+            color: white;
+            margin-top: 5rem;
+            font-size: 6rem;
+        }
+        .ut2{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+        .ut3{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+         .ut4{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        } 
+        .ut5{
+            color: white;
+            margin-top: 3rem;
+            font-size: 6rem;
+        }
+    
+    
+        .footer{
+            display: block;
+            margin-top: 15rem;
+            justify-content: space-between;
+        }
+        .lakhan{
+            margin-top: 5rem;
+         color: grey;
+         font-size: 6rem;
+         text-align: center;
+        }  
+    
+        .footer1{
+            display: flex;
+        }
+    
+        .top{
+            color: white;
+            margin-top: 5.3rem;
+            margin-right: 2rem;
+            font-size: 5rem;
+            margin-left: 30rem;
+        }
+        .arr3{
+            width:10rem;
+            height: 10rem;
+            margin-top: 5rem;
+            border-radius: 50px;
+            rotate: -90deg;
+           
+        }
+        
+    }
+    .hr9{
+        margin-top: 15rem;
+        display:block ;
+        color: black;
+    }
+    
+ }
